@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "com.highstream.app",
+  "variantName": "release",
+  "elements": [
+    {
+      "type": "UNIVERSAL",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 24,
+      "versionName": "1.2.7",
+      "outputFile": "NewHighFilm_V1.2.7_Universal_20261216.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "armeabi-v7a"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 24,
+      "versionName": "1.2.7",
+      "outputFile": "NewHighFilm_V1.2.7_ArmeabiV7a_20261216.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "arm64-v8a"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 24,
+      "versionName": "1.2.7",
+      "outputFile": "NewHighFilm_V1.2.7_Arm64V8a_20261216.apk"
+    },
+    {
+      "type": "ONE_OF_MANY",
+      "filters": [
+        {
+          "filterType": "ABI",
+          "value": "x86_64"
+        }
+      ],
+      "attributes": [],
+      "versionCode": 24,
+      "versionName": "1.2.7",
+      "outputFile": "NewHighFilm_V1.2.7_X86_64_20261216.apk"
+    }
+  ],
+  "elementType": "File",
+  "baselineProfiles": [
+    {
+      "minApi": 28,
+      "maxApi": 30,
+      "baselineProfiles": [
+        "baselineProfiles/1/NewHighFilm_V1.2.7_Universal_20261216.dm",
+        "baselineProfiles/1/NewHighFilm_V1.2.7_ArmeabiV7a_20261216.dm",
+        "baselineProfiles/1/NewHighFilm_V1.2.7_Arm64V8a_20261216.dm",
+        "baselineProfiles/1/NewHighFilm_V1.2.7_X86_64_20261216.dm"
+      ]
+    },
+    {
+      "minApi": 31,
+      "maxApi": 2147483647,
+      "baselineProfiles": [
+        "baselineProfiles/0/NewHighFilm_V1.2.7_Universal_20261216.dm",
+        "baselineProfiles/0/NewHighFilm_V1.2.7_ArmeabiV7a_20261216.dm",
+        "baselineProfiles/0/NewHighFilm_V1.2.7_Arm64V8a_20261216.dm",
+        "baselineProfiles/0/NewHighFilm_V1.2.7_X86_64_20261216.dm"
+      ]
+    }
+  ],
+  "minSdkVersionForDexing": 21
+}
