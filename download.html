@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#050505" name="theme-color"/>
+<link href="https://cdn.jsdelivr.net" rel="preconnect" crossorigin/>
+<meta content="دانلود اپلیکیشن HighFilm برای اندروید، اندروید TV، آیفون، ویندوز و مک. نسخه‌های فعال، حجم فایل و راهنمای نصب را در صفحه رسمی دانلود ببینید." name="description"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<link href="https://highfilm.github.io/download/" rel="canonical"/>
+<link href="favicon.ico" rel="icon" sizes="any"/>
+<link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="Icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="website" property="og:type"/>
+<meta content="HighFilm" property="og:site_name"/>
+<meta content="fa_IR" property="og:locale"/>
+<meta content="https://highfilm.github.io/download/" property="og:url"/>
+<meta content="دانلود اپلیکیشن HighFilm | اندروید، تلویزیون و دسکتاپ" property="og:title"/>
+<meta content="نسخه‌های فعال HighFilm را برای موبایل، تلویزیون و دسکتاپ از صفحه رسمی دانلود دریافت کنید." property="og:description"/>
+<meta content="https://highfilm.github.io/download/Icon-512.png" property="og:image"/>
+<meta content="آیکون اپلیکیشن HighFilm" property="og:image:alt"/>
+<meta content="512" property="og:image:width"/>
+<meta content="512" property="og:image:height"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="دانلود اپلیکیشن HighFilm" name="twitter:title"/>
+<meta content="نسخه‌های HighFilm برای موبایل، تلویزیون و دسکتاپ" name="twitter:description"/>
+<meta content="https://highfilm.github.io/download/Icon-512.png" name="twitter:image"/>
+<meta content="آیکون اپلیکیشن HighFilm" name="twitter:image:alt"/>
+<title>دانلود اپلیکیشن HighFilm | اندروید، Android TV، ویندوز و مک</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"HighFilm","url":"https://highfilm.github.io/download/","description":"اپلیکیشن تماشای فیلم و سریال HighFilm برای موبایل، تلویزیون و دسکتاپ","applicationCategory":"EntertainmentApplication","operatingSystem":"Android, Android TV, iOS, Windows, macOS, Web","image":"https://highfilm.github.io/download/Icon-512.png","inLanguage":"fa-IR"}
+</script>
+<style>
+    /* فونت اختیاری: اگر لود نشد، خودکار Tahoma استفاده می‌شود. برای سرعت بهتر می‌توانید فایل را روی هاست خودتان بگذارید. */
+    @font-face{font-family:"Vazirmatn";font-weight:100 900;font-display:swap;
+      src:url("https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/fonts/webfonts/Vazirmatn%5Bwght%5D.woff2") format("woff2")}
+
+    :root{
+      --bg:#050505;--card:#101012;--text:#fff;--muted:#a6a6ad;
+      --orange:#ff6a00;--orange2:#ff9a3d;--line:rgba(255,255,255,.09);
+      --shadow:0 30px 90px rgba(0,0,0,.5);--max:1240px;
+      --font:"Vazirmatn",Tahoma,"Segoe UI",Arial,sans-serif;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    @media(min-width:951px) and (min-height:640px){html{scroll-snap-type:y proximity}}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit;color:inherit}
+    h1,h2,h3,p{margin-top:0}
+    ::selection{background:var(--orange);color:#000}
+    a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--orange2);outline-offset:3px}
+    svg{display:block}
+    .ic{width:22px;height:22px;fill:currentColor;flex:none}
+
+    .grain{position:fixed;inset:0;pointer-events:none;opacity:.035;z-index:99;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.75'/%3E%3C/svg%3E")}
+    .progress{position:fixed;top:0;right:0;height:3px;width:0;z-index:120;background:linear-gradient(90deg,var(--orange),#ffc272);box-shadow:0 0 24px var(--orange)}
+
+    /* ---------- Nav ---------- */
+    .nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(calc(100% - 28px),var(--max));z-index:90;
+      display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 12px 9px 14px;border:1px solid var(--line);
+      background:rgba(9,9,10,.74);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:20px;box-shadow:0 10px 50px rgba(0,0,0,.28)}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.5px}
+    .brand-mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--orange),#ffad54);display:grid;place-items:center;box-shadow:0 8px 30px rgba(255,106,0,.25)}
+    .brand-mark svg{width:22px;height:22px}
+    .brand small{display:block;color:var(--muted);font-weight:400;font-size:10px;letter-spacing:0}
+    .navlinks{display:flex;gap:4px;align-items:center}
+    .navlinks a{padding:9px 12px;border-radius:12px;color:#cacacf;font-size:13px;transition:.2s}
+    .navlinks a:hover{background:#171719;color:#fff}
+    .navlinks a.on{background:#1c1c1f;color:#fff;box-shadow:inset 0 -2px 0 var(--orange)}
+    .navlinks .nav-cta{background:#fff;color:#050505;font-weight:800;margin-inline-start:6px;box-shadow:none}
+    .navlinks .nav-cta:hover{background:#ffe2c8;color:#050505}
+
+    /* ---------- Dock (mobile) ---------- */
+    .dock{display:none;position:fixed;z-index:95;bottom:calc(10px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);
+      width:min(calc(100% - 20px),460px);padding:6px;gap:2px;justify-content:space-between;border:1px solid var(--line);border-radius:22px;
+      background:rgba(12,12,14,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 12px 40px rgba(0,0,0,.5)}
+    .dock a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px 7px;border-radius:16px;color:#9c9ca4;font-size:10.5px;transition:.2s}
+    .dock a svg{width:20px;height:20px;fill:currentColor}
+    .dock a.on{background:var(--orange);color:#140800;font-weight:800}
+
+    /* ---------- Sections ---------- */
+    .sec{position:relative;min-height:100svh;display:flex;align-items:center;padding:104px 24px 52px;overflow:hidden;isolation:isolate;scroll-snap-align:start}
+    .g-l{background:radial-gradient(circle at 10% 50%,rgba(255,106,0,.13),transparent 36%),#060607}
+    .g-r{background:radial-gradient(circle at 90% 50%,rgba(255,106,0,.13),transparent 36%),#080809}
+    .ghost{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;direction:ltr;white-space:nowrap;
+      font-size:clamp(90px,21vw,330px);font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.055)}
+    .wrap{width:min(100%,var(--max));margin:auto}
+    .pgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center}
+    .pgrid.flip .stage{order:-1}
+
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid rgba(255,130,34,.25);background:rgba(255,106,0,.08);border-radius:999px;color:#ffb98a;font-size:13px}
+    .dot{width:7px;height:7px;border-radius:99px;background:var(--orange);box-shadow:0 0 16px var(--orange);flex:none}
+    .badge.muted{border-color:var(--line);background:rgba(255,255,255,.04);color:#b8b8bf}
+    .badge.muted .dot{background:#77777e;box-shadow:none}
+    h1{font-size:clamp(36px,min(5.4vw,9.4vh),82px);line-height:1.2;margin:18px 0 16px;font-weight:900}
+    h2{font-size:clamp(31px,min(4.6vw,8.4vh),66px);line-height:1.22;margin:16px 0 14px;font-weight:900}
+    .gradient{display:block;background:linear-gradient(90deg,#fff 5%,#ffb06b 60%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:clamp(15px,1.45vw,19px);line-height:1.95;color:#b8b9c0;max-width:46ch;margin-bottom:0}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+    .chips li{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);font-size:13px;color:#d4d4d8}
+    .chips svg{width:14px;height:14px;color:var(--orange2)}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .note{margin:14px 0 0;font-size:12px;line-height:1.8;color:#85858d;max-width:46ch}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 22px;border-radius:16px;border:1px solid var(--line);
+      background:#141416;color:#fff;font-weight:800;transition:.22s ease;cursor:pointer}
+    .btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.2)}
+    .btn.primary{background:linear-gradient(135deg,var(--orange),#ff8736);color:#120800;border:none;box-shadow:0 14px 45px rgba(255,106,0,.26)}
+    .btn svg{width:20px;height:20px}
+    .btn.disabled{opacity:.45;pointer-events:none;box-shadow:none}
+
+    /* ---------- Hero ---------- */
+    .hero-sec{padding-bottom:28px}
+    .hero{display:grid;grid-template-columns:1.05fr .95fr;grid-template-areas:"text art" "tix tix";column-gap:40px;row-gap:clamp(16px,3.2vh,34px);align-items:center}
+    .hero-text{grid-area:text}
+    .hero-art{grid-area:art;position:relative;display:grid;place-items:center}
+    .hero-tix{grid-area:tix}
+    .hero .chips{margin-top:20px}
+    .hero .chips li{padding:7px 11px;font-size:12.5px}
+    .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+    @keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+    .tix-cap{font-size:13px;color:var(--muted);margin:0 0 10px}
+    .tickets{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+    .tk{--cut:62px;position:relative;display:block;border-radius:16px;background:linear-gradient(160deg,#151518,#0c0c0e);border:1px solid var(--line);transition:transform .22s,border-color .22s;
+      -webkit-mask:radial-gradient(circle 7px at 0 var(--cut),#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 7px at 100% var(--cut),#0000 97%,#000) right/51% 100% no-repeat;
+      mask:radial-gradient(circle 7px at 0 var(--cut),#0000 97%,#000) left/51% 100% no-repeat,radial-gradient(circle 7px at 100% var(--cut),#0000 97%,#000) right/51% 100% no-repeat}
+    .tk:hover{transform:translateY(-4px)}
+    .tk-top{display:flex;flex-direction:column;justify-content:center;gap:8px;height:var(--cut);padding:0 14px}
+    .tk-top b{font-size:13px;font-weight:800;direction:ltr;text-align:right}
+    .tk-top .ic{width:24px;height:24px;color:#e9e9ee}
+    .tk-bot{display:flex;justify-content:space-between;align-items:center;height:38px;padding:0 14px;border-top:1.5px dashed rgba(255,255,255,.15);font-size:12px;color:var(--muted)}
+    .tk-bot svg{width:14px;height:14px}
+    .tk.ok{background:linear-gradient(160deg,#2c1507,#0d0805);border-color:rgba(255,106,0,.45)}
+    .tk.ok .tk-top .ic{color:var(--orange2)}
+    .tk.ok .tk-bot{color:var(--orange2);font-weight:700;border-top-color:rgba(255,140,50,.35)}
+
+    .float{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(16,16,18,.84);
+      backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--shadow);font-size:12.5px;z-index:5}
+    .float b{display:block;font-size:12.5px;margin-bottom:5px}
+    .float .pl{width:32px;height:32px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#120800}
+    .float .pl svg{width:13px;height:13px;fill:currentColor}
+    .bar{width:90px;height:4px;border-radius:4px;background:#2b2b2f;overflow:hidden}
+    .bar i{display:block;height:100%;background:var(--orange2);border-radius:4px}
+    .float.f1{left:-3%;bottom:15%}
+    .float.f2{right:2%;top:10%;font-weight:800}
+    .live{width:8px;height:8px;border-radius:50%;background:#ff3b30;box-shadow:0 0 12px #ff3b30;animation:pulse 1.6s infinite}
+    @keyframes pulse{50%{opacity:.35}}
+
+    /* ---------- Poster tiles ---------- */
+    .posters{display:grid;gap:7px}
+    .po{display:block;position:relative;border-radius:8px;overflow:hidden;background:linear-gradient(160deg,var(--a),var(--b));aspect-ratio:2/3}
+    .po:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 18%,rgba(255,255,255,.3),transparent 46%)}
+    .po:after{content:"";position:absolute;left:30%;right:12%;bottom:10%;height:4px;border-radius:4px;background:rgba(255,255,255,.7);box-shadow:0 8px 0 -1px rgba(255,255,255,.32)}
+
+    /* ---------- Devices ---------- */
+    .stage{position:relative;display:grid;place-items:center;min-width:0}
+    .phone{position:relative;height:var(--ph,min(58svh,520px));aspect-ratio:9/18.6;border-radius:44px;padding:9px;
+      background:linear-gradient(145deg,#2a2a2e,#0a0a0b);box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08),0 0 90px rgba(255,106,0,.14)}
+    .phone:after{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:26%;height:17px;border-radius:12px;background:#000;z-index:3}
+    .phone.punch:after{width:11px;height:11px;border-radius:50%;top:19px}
+    .ph{height:100%;border-radius:36px;overflow:hidden;background:#09090a;padding:38px 12px 12px;display:flex;flex-direction:column;gap:10px}
+    .ph-bar{display:flex;gap:8px;align-items:center}
+    .ph-logo{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,var(--orange),#ffad54);flex:none}
+    .ph-search{flex:1;height:22px;border-radius:11px;background:#18181b}
+    .ph-hero{flex:1;min-height:0;border-radius:16px;position:relative;overflow:hidden;
+      background:radial-gradient(circle at 72% 18%,rgba(255,160,70,.75),transparent 46%),linear-gradient(160deg,#8a3200,#160a05 75%)}
+    .ph-hero:before{content:"";position:absolute;right:12px;bottom:14px;width:60%;height:5px;border-radius:5px;background:rgba(255,255,255,.75);box-shadow:0 -12px 0 0 rgba(255,255,255,.35),-22px 11px 0 -1px rgba(255,255,255,.22)}
+    .ph-hero .pl{position:absolute;left:12px;bottom:12px;width:32px;height:32px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#120800}
+    .ph-hero .pl svg{width:12px;height:12px;fill:currentColor}
+    .ph-label{height:8px;width:36%;border-radius:4px;background:#2a2a2e;flex:none}
+    .ph .posters{grid-template-columns:repeat(3,1fr);flex:none}
+    .ph-nav{display:flex;justify-content:space-around;padding-top:4px;flex:none}
+    .ph-nav i{width:18px;height:18px;border-radius:6px;background:#26262a}
+    .ph-nav i:first-child{background:var(--orange)}
+    .soon-tag{position:absolute;z-index:6;top:20%;left:50%;transform:translateX(-50%) rotate(-6deg);padding:10px 22px;border-radius:14px;background:#f4e6cf;color:#16110e;font-weight:900;font-size:17px;box-shadow:var(--shadow)}
+
+    .tv{position:relative;width:min(100%,620px)}
+    .tv-bezel{aspect-ratio:16/9;border-radius:16px;padding:8px;background:#1b1b1e;box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08),0 0 90px rgba(255,106,0,.14)}
+    .tv-screen{height:100%;border-radius:10px;overflow:hidden;background:#08080a;padding:3.2%;display:flex;flex-direction:column;gap:4%}
+    .tv-banner{flex:1;min-height:0;border-radius:10px;position:relative;overflow:hidden;background:radial-gradient(circle at 75% 20%,rgba(255,160,70,.7),transparent 45%),linear-gradient(150deg,#8a3200,#140a06 75%)}
+    .tv-banner:before{content:"";position:absolute;right:5%;bottom:14%;width:34%;height:7px;border-radius:5px;background:rgba(255,255,255,.75);box-shadow:0 -16px 0 0 rgba(255,255,255,.35),-30px 16px 0 -2px rgba(255,255,255,.22)}
+    .tv-screen .posters{grid-template-columns:repeat(6,1fr);gap:2.4%;flex:none}
+    .tv-screen .po:nth-child(2){outline:2px solid var(--orange);outline-offset:2px;transform:scale(1.1);box-shadow:0 0 26px rgba(255,106,0,.55);z-index:1}
+    .tv-stand{width:20%;height:14px;margin:0 auto;background:#1b1b1e;border-radius:0 0 10px 10px}
+    .tv-foot{width:40%;height:6px;margin:0 auto;background:#222226;border-radius:0 0 8px 8px}
+    .remote{position:absolute;left:-3%;bottom:2%;width:44px;height:118px;border-radius:24px;background:linear-gradient(160deg,#222226,#121214);border:1px solid var(--line);transform:rotate(14deg);box-shadow:var(--shadow)}
+    .remote:before{content:"";position:absolute;top:12px;left:50%;transform:translateX(-50%);width:24px;height:24px;border-radius:50%;border:2px solid var(--orange)}
+    .remote:after{content:"";position:absolute;bottom:14px;left:50%;transform:translateX(-50%);width:16px;height:5px;border-radius:5px;background:#35353a;box-shadow:0 -12px 0 #35353a,0 -24px 0 #35353a}
+
+    .lap,.brw{position:relative;width:min(100%,600px)}
+    .lap-screen{aspect-ratio:16/10;border-radius:14px 14px 4px 4px;padding:8px;background:#1b1b1e;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.08),0 0 90px rgba(255,106,0,.14)}
+    .lap-base{height:13px;margin:0 -7%;border-radius:0 0 20px 20px;background:linear-gradient(#2c2c30,#141416);position:relative}
+    .lap-base:after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:16%;height:5px;border-radius:0 0 8px 8px;background:#0b0b0c}
+    .brw-frame{aspect-ratio:16/10.5;border-radius:14px;padding:0;background:#1b1b1e;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.1),0 0 90px rgba(255,106,0,.14);overflow:hidden}
+    .win{height:100%;border-radius:8px;overflow:hidden;background:#09090a;display:flex;flex-direction:column}
+    .brw-frame .win{border-radius:0}
+    .tb{display:flex;align-items:center;height:26px;padding:0 10px;background:#121214;direction:ltr;flex:none}
+    .t-mac i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;background:#ff5f57}
+    .t-mac i:nth-child(2){background:#febc2e}.t-mac i:nth-child(3){background:#28c840}
+    .t-win{margin-left:auto}
+    .t-win i{display:inline-block;width:9px;height:9px;margin-left:11px;border:1.5px solid #77777e}
+    .t-win i:first-child{border-width:0 0 1.5px;height:5px}
+    .lap[data-os=windows] .t-mac{display:none}.lap[data-os=mac] .t-win{display:none}
+    .url{flex:1;margin:0 10px;height:16px;border-radius:8px;background:#1f1f22;display:flex;align-items:center;padding:0 9px;gap:6px;font-size:9px;color:#8d8d94}
+    .url svg{width:9px;height:9px;fill:#8d8d94}
+    .win-body{flex:1;min-height:0;display:grid;grid-template-columns:20% 1fr}
+    .side{padding:10px 9px;display:flex;flex-direction:column;gap:8px;border-inline-end:1px solid rgba(255,255,255,.06)}
+    .side i{display:block;height:8px;border-radius:4px;background:#222226}
+    .side i:first-child{background:var(--orange);margin-bottom:6px}
+    .main{padding:10px;display:flex;flex-direction:column;gap:8px;min-width:0}
+    .banner{flex:1;min-height:0;border-radius:10px;position:relative;overflow:hidden;background:radial-gradient(circle at 75% 20%,rgba(255,160,70,.7),transparent 45%),linear-gradient(150deg,#8a3200,#140a06 75%)}
+    .banner:before{content:"";position:absolute;right:5%;bottom:14%;width:32%;height:6px;border-radius:5px;background:rgba(255,255,255,.75);box-shadow:0 -14px 0 0 rgba(255,255,255,.35)}
+    .main .posters{grid-template-columns:repeat(5,1fr);gap:6px;flex:none}
+    .tabs{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03);margin-bottom:6px;direction:ltr}
+    .tabs button{border:0;background:transparent;padding:8px 16px;border-radius:10px;cursor:pointer;color:#a6a6ad;font-weight:700;font-size:13px;transition:.2s}
+    .tabs button[aria-selected=true]{background:#fff;color:#050505}
+    .chip-float{position:absolute;z-index:5;left:2%;bottom:-4%;padding:10px 16px;border-radius:14px;background:var(--orange);color:#120800;font-weight:900;font-size:13px;transform:rotate(-4deg);box-shadow:0 16px 40px rgba(255,106,0,.3)}
+
+    /* ---------- FAQ ---------- */
+    .faq{min-height:auto;padding-block:84px 70px;background:radial-gradient(circle at 20% 20%,rgba(255,106,0,.08),transparent 32%),#050505}
+    .faq-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:start}
+    .faq h2{font-size:clamp(30px,4vw,54px)}
+    details{border-bottom:1px solid var(--line);padding:20px 0}
+    details:first-child{padding-top:0}
+    summary{cursor:pointer;font-weight:800;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";width:30px;height:30px;flex:none;border-radius:10px;background:#141416;display:grid;place-items:center;color:#ff9a52;transition:.2s}
+    details[open] summary:after{content:"–";background:#2a1507}
+    details p{color:var(--muted);line-height:1.95;margin:14px 0 0}
+    footer{border-top:1px solid var(--line);padding:30px 24px 44px;background:#050505;color:var(--muted);font-size:14px}
+    .footer-inner{width:min(100%,var(--max));margin:auto;display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}
+    .footer-brand{color:#fff;font-weight:900}
+
+    /* ---------- Responsive ---------- */
+    @media(max-width:1100px){
+      .tickets{gap:8px}.tk-top,.tk-bot{padding-inline:11px}
+    }
+    @media(max-width:950px){
+      body{padding-bottom:86px}
+      .navlinks a:not(.nav-cta){display:none}
+      .dock{display:flex}
+      .sec{min-height:auto;padding:92px 22px 44px}
+      .pgrid,.faq-grid{grid-template-columns:1fr;gap:34px}
+      .pgrid .stage,.pgrid.flip .stage{order:2}
+      .hero{grid-template-columns:1fr;grid-template-areas:"text" "tix" "art";row-gap:24px}
+      .tickets{grid-template-columns:repeat(3,1fr)}
+      .hero-art{height:340px;overflow:hidden;align-items:start;-webkit-mask:linear-gradient(#000 62%,transparent);mask:linear-gradient(#000 62%,transparent)}
+      .hero-art .phone{--ph:520px;transform:none}
+      .float{display:none}
+      .stage.phone-stage{height:330px;overflow:hidden;align-items:start;-webkit-mask:linear-gradient(#000 64%,transparent);mask:linear-gradient(#000 64%,transparent)}
+      .stage .phone{--ph:520px}
+      .lead,.note{max-width:60ch}
+      .ghost{top:30%}
+      .faq{padding-block:60px 40px}
+    }
+    @media(max-width:620px){
+      .sec{padding:84px 18px 36px}
+      .nav{top:10px;width:calc(100% - 20px)}
+      .brand small{display:none}
+      h1{font-size:clamp(34px,10.5vw,48px)}
+      h2{font-size:clamp(29px,8.6vw,40px)}
+      .hero-art{height:260px}
+      .hero-art .phone,.stage .phone{--ph:440px}
+      .stage.phone-stage{height:270px}
+      .actions .btn{width:100%}
+      .tk{--cut:56px}.tk-top{gap:6px}.tk-top b{font-size:12.5px}
+      .chips li{font-size:12.5px}
+      .tv-stand{height:10px}.remote{display:none}
+      .footer-inner{flex-direction:column;align-items:flex-start}
+    }
+    @media(prefers-reduced-motion:reduce){
+      *{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+    }
+
+.brand-mark{background:#000;overflow:hidden}.brand-mark img{width:100%;height:100%;object-fit:contain}.hf-hero{min-height:300px;aspect-ratio:1.15;isolation:isolate;overflow:visible;mask:none;-webkit-mask:none;height:auto}.hf-logo{width:min(78%,380px);height:auto;object-fit:contain;mix-blend-mode:screen;z-index:1;filter:drop-shadow(0 0 25px #ff650033)}.hf-orbit{position:absolute;width:82%;aspect-ratio:1;border:1px solid #ff7b0025;border-radius:50%;box-shadow:0 0 70px #ff6a001b,inset 0 0 50px #ff6a0010}.hf-motion{display:inline-grid;place-items:center;pointer-events:none}.hf-motion img{display:block;width:100%;height:auto;object-fit:contain}.hf-hero .hf-motion{position:absolute;width:clamp(54px,8vw,100px);z-index:2;border-radius:24px;overflow:hidden;background:#0b0b0e;border:1px solid #ff8b3230;box-shadow:0 12px 35px #0008}.hf-splash{top:3%;right:5%}.hf-group{bottom:8%;left:3%}.hf-play{bottom:2%;right:13%}.hf-inline{width:58px;vertical-align:middle;margin-top:12px;border-radius:14px;overflow:hidden}.hf-inline + .actions{margin-top:8px}.ph-logo{background:#ff6a00 url(Icon-192.png) center/cover no-repeat}@media(max-width:950px){.hero{grid-template-areas:"text" "art" "tix"}.hf-hero{max-width:440px;width:100%;margin:auto;min-height:220px;aspect-ratio:1.45;align-items:center}.hf-logo{width:min(65%,270px)}.hf-hero .hf-motion{width:60px}.hf-inline{width:48px}}@media(max-width:380px){.hf-hero{min-height:190px}.hf-hero .hf-motion{width:48px}}
+</style>
+<link href="Icon-192.png" rel="icon"/>
+
+<style>#android .real-android-stage{height:auto;overflow:visible;mask:none;-webkit-mask:none;align-items:center} .real-android{margin:0;display:grid;justify-items:center;gap:12px;width:100%}.real-android-frame{width:min(100%, 310px, 36svh);padding:7px;border-radius:32px;background:linear-gradient(145deg,#383438,#080808);border:1px solid #ffffff24;box-shadow:0 24px 70px #0009,0 0 75px #ff6a0029}.real-android-frame img{display:block;width:100%;height:auto;border-radius:25px}.real-android figcaption{font-size:12px;color:var(--muted)}@media(max-width:950px){.real-android-frame{width:min(76vw,310px)}#android .real-android-stage{padding-bottom:10px}}</style><style>.hf-social{display:flex;flex-wrap:wrap;gap:10px}.hf-social a{display:flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);transition:.2s}.hf-social a:hover{border-color:var(--orange);color:var(--orange2)}.hf-social svg{width:24px;height:24px;color:var(--orange2)}.hf-social small{display:block;color:var(--muted);font-size:11px}.faq .lead{margin-bottom:20px}@media(max-width:620px){.hf-social{width:100%}.hf-social a{flex:1;min-width:130px}}</style>
+<style>footer{border-top:1px solid var(--line);padding:30px 24px 44px;background:#050505;color:var(--muted);font-size:13px}.tk{display:block}</style>
+</head>
+<body>
+<!-- آیکون‌ها -->
+<svg aria-hidden="true" height="0" style="position:absolute" width="0">
+<symbol id="i-android" viewbox="0 0 24 24"><path d="M7.2 6.2 5.7 3.6l.9-.5 1.6 2.7a9.7 9.7 0 0 1 7.6 0l1.6-2.7.9.5-1.5 2.6A7.2 7.2 0 0 1 20 12H4a7.2 7.2 0 0 1 3.2-5.8ZM8 9.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM4 13h16v5a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-5Z"></path></symbol>
+<symbol id="i-apple" viewbox="0 0 24 24"><path d="M17.1 12.5c0-2.6 2.1-3.8 2.2-3.9a4.7 4.7 0 0 0-3.7-2c-1.6-.2-3.1.9-3.9.9-.8 0-2-1-3.4-1-1.7 0-3.4 1-4.3 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.3 2.5 1.3 0 1.8-.8 3.4-.8s2 .8 3.4.8c1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.8-1.1-2.8-4Zm-2.6-7.6c.7-.9 1.2-2.1 1.1-3.3-1.1 0-2.4.7-3.2 1.6-.7.8-1.3 2-1.1 3.2 1.2.1 2.4-.6 3.2-1.5Z"></path></symbol>
+<symbol id="i-tv" viewbox="0 0 24 24"><path d="M3 6h18v12H3V6Zm2 2v8h14V8H5Zm4.3 1.3 5 2.7-5 2.7V9.3ZM8 20h8v1.5H8z"></path></symbol>
+<symbol id="i-win" viewbox="0 0 24 24"><path d="M3 5.2 11 4v7H3V5.2Zm9-1.4L21 2.5V11h-9V3.8ZM3 12h8v7L3 17.8V12Zm9 0h9v8.5L12 19.2V12Z"></path></symbol>
+<symbol id="i-web" viewbox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 2c.9 1 1.7 2.6 2.1 5H9.9c.4-2.4 1.2-4 2.1-5ZM8.1 5.1A12 12 0 0 0 7.9 9H4.3a8 8 0 0 1 3.8-3.9ZM4.1 11h3.7a21 21 0 0 0 0 2H4.1a8 8 0 0 1 0-2Zm.2 4h3.6c.1 1.4.2 2.8.2 3.9A8 8 0 0 1 4.3 15Zm5.6 0h4.2c-.4 2.4-1.2 4-2.1 5-.9-1-1.7-2.6-2.1-5Zm0-2a19 19 0 0 1 0-2h4.2a19 19 0 0 1 0 2H9.9Zm6.2 2h3.6a8 8 0 0 1-3.8 3.9c.1-1.1.2-2.5.2-3.9Zm.2-2a21 21 0 0 0 0-2h3.6a8 8 0 0 1 0 2h-3.6Zm-.2-4a12 12 0 0 0-.2-3.9A8 8 0 0 1 19.7 9h-3.6Z"></path></symbol>
+<symbol id="i-laptop" viewbox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v10H3V6a1 1 0 0 1 1-1Zm1 2v7h14V7H5ZM1.5 17.5h21V19a1 1 0 0 1-1 1h-19a1 1 0 0 1-1-1v-1.5Z"></path></symbol>
+<symbol id="i-home" viewbox="0 0 24 24"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9Z"></path></symbol>
+<symbol id="i-play" viewbox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z"></path></symbol>
+<symbol id="i-lock" viewbox="0 0 24 24"><path d="M7 10V8a5 5 0 0 1 10 0v2h1a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h1Zm2 0h6V8a3 3 0 0 0-6 0v2Z"></path></symbol>
+<symbol id="i-dl" viewbox="0 0 24 24"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"></path></symbol>
+<symbol id="i-chev" viewbox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path></symbol>
+<symbol id="i-check" viewbox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"></path></symbol>
+</svg>
+<div class="grain"></div><div class="progress" id="progress"></div>
+<nav class="nav">
+<a class="brand" href="#home">
+<span class="brand-mark"><img alt="" src="Icon-192.png"/></span>
+<span>HIGHFILM<small>یک کلیک تا سینما</small></span>
+</a>
+<div class="navlinks">
+<a data-s="android" href="#android">اندروید</a>
+<a data-s="ios" href="#ios">iOS</a>
+<a data-s="tv" href="#tv">تلویزیون</a>
+<a data-s="desktop" href="#desktop">دسکتاپ</a>
+<a data-s="web" href="#web">وب</a>
+<a data-s="faq" href="#faq">راهنما</a>
+<a class="nav-cta" href="#android" id="navCta">دانلود برنامه</a>
+</div>
+</nav>
+<nav aria-label="انتخاب پلتفرم" class="dock">
+<a data-s="home" href="#home"><svg><use href="#i-home"></use></svg><span>خانه</span></a>
+<a data-s="android" href="#android"><svg><use href="#i-android"></use></svg><span>اندروید</span></a>
+<a data-s="ios" href="#ios"><svg><use href="#i-apple"></use></svg><span>iOS</span></a>
+<a data-s="tv" href="#tv"><svg><use href="#i-tv"></use></svg><span>تلویزیون</span></a>
+<a data-s="desktop" href="#desktop"><svg><use href="#i-laptop"></use></svg><span>دسکتاپ</span></a>
+<a data-s="web" href="#web"><svg><use href="#i-web"></use></svg><span>وب</span></a>
+</nav>
+<main>
+<section class="sec hero-sec" id="home">
+<div class="wrap hero">
+<div class="hero-text">
+<span class="badge rise"><i class="dot"></i>۶ پلتفرم، یک حساب</span>
+<h1 class="rise" style="--d:.08s">دانلود HighFilm، <span class="gradient">سینما هرجا که تویی.</span></h1>
+<p class="lead rise" style="--d:.16s">فیلم و سریال، تلویزیون زنده و ادامه تماشا؛ از موبایل تا تلویزیون و دسکتاپ در یک رابط تاریک و سریع.</p>
+<div class="actions rise" style="--d:.24s">
+<a class="btn primary is-loading" href="#android" id="heroCta"><svg><use href="#i-dl"></use></svg><span id="heroCtaLabel">در حال بارگذاری…</span></a>
+</div>
+<p class="note" id="dlError" hidden></p>
+<ul class="chips rise" style="--d:.3s">
+<li><svg><use href="#i-check"></use></svg>فیلم و سریال</li>
+<li><svg><use href="#i-check"></use></svg>ادامه تماشا</li>
+<li><svg><use href="#i-check"></use></svg>تلویزیون زنده</li>
+<li><svg><use href="#i-check"></use></svg>پروفایل شخصی</li>
+<li><svg><use href="#i-check"></use></svg>چند دستگاه</li>
+<li><svg><use href="#i-check"></use></svg>رابط سینمایی</li>
+</ul>
+</div>
+<div aria-hidden="true" class="hero-art rise hf-hero" style="--d:.2s"><div class="hf-orbit"></div><img alt="" class="hf-logo" src="Icon-512.png"/></div>
+</div>
+<div class="wrap hero-tix rise" style="--d:.34s">
+<p class="tix-cap">نسخه‌های در دسترس</p>
+<div class="tickets">
+<a class="tk" data-ticket="android" href="#android"><div class="tk-top"><svg class="ic"><use href="#i-android"></use></svg><b data-tk-ver="android">—</b></div><div class="tk-bot"><span>اندروید</span><svg><use href="#i-dl"></use></svg></div></a>
+<a class="tk" data-ticket="ios" href="#ios"><div class="tk-top"><svg class="ic"><use href="#i-apple"></use></svg><b data-tk-ver="ios">—</b></div><div class="tk-bot"><span>iOS</span><svg><use href="#i-dl"></use></svg></div></a>
+<a class="tk" data-ticket="tv" href="#tv"><div class="tk-top"><svg class="ic"><use href="#i-tv"></use></svg><b data-tk-ver="tv">—</b></div><div class="tk-bot"><span>تلویزیون</span><svg><use href="#i-dl"></use></svg></div></a>
+<a class="tk" data-ticket="windows" href="#desktop"><div class="tk-top"><svg class="ic"><use href="#i-win"></use></svg><b data-tk-ver="windows">—</b></div><div class="tk-bot"><span>ویندوز</span><svg><use href="#i-dl"></use></svg></div></a>
+<a class="tk" data-ticket="macos" href="#desktop"><div class="tk-top"><svg class="ic"><use href="#i-laptop"></use></svg><b data-tk-ver="macos">—</b></div><div class="tk-bot"><span>مک</span><svg><use href="#i-dl"></use></svg></div></a>
+<a class="tk" data-ticket="web" href="#web"><div class="tk-top"><svg class="ic"><use href="#i-web"></use></svg><b data-tk-ver="web">—</b></div><div class="tk-bot"><span>وب</span><svg><use href="#i-dl"></use></svg></div></a>
+</div>
+</div>
+</section>
+
+<section class="sec g-l" id="android">
+<div class="ghost">ANDROID</div>
+<div class="wrap pgrid">
+<div class="stage real-android-stage">
+<figure class="real-android">
+<div class="real-android-frame"><img alt="اپ HighFilm روی اندروید" src="Icon-512.png"/></div>
+<figcaption>HighFilm برای گوشی و تبلت اندروید</figcaption>
+</figure>
+</div>
+<div>
+<span class="badge"><i class="dot"></i>اندروید</span>
+<h2>روی گوشی، <span class="gradient">همیشگی.</span></h2>
+<p class="lead">فایل APK نسخه‌ی رسمی را مستقیم از پنل مدیریت دریافت کنید. نسخه‌ی جدید از طریق خود اپ هم اطلاع داده می‌شود.</p>
+<div class="actions"><a class="btn primary is-loading" data-dl="android" href="#"><svg><use href="#i-dl"></use></svg><span>دانلود برای اندروید</span></a></div>
+<p class="note" data-meta="android"></p>
+</div>
+</div>
+</section>
+
+<section class="sec g-r" id="ios">
+<div class="ghost">iOS</div>
+<div class="wrap pgrid flip">
+<div class="stage phone-stage">
+<div class="phone punch"><div class="ph"><div class="ph-bar"><span class="ph-logo"></span><span class="ph-search"></span></div><div class="ph-hero"><span class="pl"><svg><use href="#i-play"></use></svg></span></div><span class="ph-label"></span><div class="posters"><span class="po" style="--a:#8a3200;--b:#160a05"></span><span class="po" style="--a:#20304a;--b:#0b1220"></span><span class="po" style="--a:#4a2030;--b:#180b12"></span></div><div class="ph-nav"><i></i><i></i><i></i><i></i></div></div></div>
+</div>
+<div>
+<span class="badge"><i class="dot"></i>iOS</span>
+<h2>آیفون و آیپد، <span class="gradient">بدون مرز.</span></h2>
+<p class="lead">نسخه‌ی iOS از پنل مدیریت فعال می‌شود؛ لینک نصب فقط از طریق دکمه‌ی همین صفحه در دسترس است.</p>
+<div class="actions"><a class="btn primary is-loading" data-dl="ios" href="#"><svg><use href="#i-dl"></use></svg><span>دانلود برای iOS</span></a></div>
+<p class="note" data-meta="ios"></p>
+</div>
+</div>
+</section>
+
+<section class="sec g-l" id="tv">
+<div class="ghost">ANDROID TV</div>
+<div class="wrap pgrid">
+<div class="stage">
+<div class="tv">
+<div class="tv-bezel"><div class="tv-screen"><div class="tv-banner"></div><div class="posters"><span class="po" style="--a:#8a3200;--b:#160a05"></span><span class="po" style="--a:#20304a;--b:#0b1220"></span><span class="po" style="--a:#4a2030;--b:#180b12"></span><span class="po" style="--a:#2a3a20;--b:#0b120a"></span><span class="po" style="--a:#3a2a50;--b:#120b1a"></span><span class="po" style="--a:#503a20;--b:#1a120a"></span></div></div></div>
+<div class="tv-stand"></div><div class="tv-foot"></div>
+</div>
+<div class="remote"></div>
+</div>
+<div>
+<span class="badge"><i class="dot"></i>Android TV</span>
+<h2>تلویزیون، <span class="gradient">با ریموت.</span></h2>
+<p class="lead">رابط مخصوص تلویزیون با پیمایش کامل توسط ریموت. دکمه‌ها، صفحه‌ی دانلودها و دیالوگ بروزرسانی همه با D-pad کار می‌کنند.</p>
+<div class="actions"><a class="btn primary is-loading" data-dl="tv" href="#"><svg><use href="#i-dl"></use></svg><span>دانلود برای Android TV</span></a></div>
+<p class="note" data-meta="tv"></p>
+</div>
+</div>
+</section>
+
+<section class="sec g-r" id="desktop">
+<div class="ghost">DESKTOP</div>
+<div class="wrap pgrid flip">
+<div class="stage">
+<div class="tabs" role="tablist" aria-label="سیستم‌عامل">
+<button type="button" data-os-tab="windows" aria-selected="true">Windows</button>
+<button type="button" data-os-tab="mac" aria-selected="false">macOS</button>
+</div>
+<div class="lap" id="desktopPreview" data-os="windows">
+<div class="lap-screen"><div class="win"><div class="tb"><span class="t-mac"><i></i><i></i><i></i></span><span class="url"><svg><use href="#i-lock"></use></svg>highfilm.app</span><span class="t-win"><i></i><i></i><i></i></span></div><div class="win-body"><div class="side"><i></i><i></i><i></i><i></i></div><div class="main"><div class="banner"></div><div class="posters"><span class="po" style="--a:#8a3200;--b:#160a05"></span><span class="po" style="--a:#20304a;--b:#0b1220"></span><span class="po" style="--a:#4a2030;--b:#180b12"></span><span class="po" style="--a:#2a3a20;--b:#0b120a"></span><span class="po" style="--a:#3a2a50;--b:#120b1a"></span></div></div></div></div></div>
+<div class="lap-base"></div>
+</div>
+</div>
+<div>
+<span class="badge"><i class="dot"></i>دسکتاپ</span>
+<h2>ویندوز و مک، <span class="gradient">تمام‌صفحه.</span></h2>
+<p class="lead">نسخه‌ی دسکتاپ با پنجره‌ی قابل تغییر اندازه و پخش روان؛ فایل مناسب سیستم‌عامل خود را از همین صفحه بگیرید.</p>
+<div class="actions">
+<a class="btn primary is-loading" data-dl="windows" href="#"><svg><use href="#i-win"></use></svg><span>دانلود برای ویندوز</span></a>
+<a class="btn is-loading" data-dl="macos" href="#"><svg><use href="#i-laptop"></use></svg><span>دانلود برای مک</span></a>
+</div>
+<p class="note" data-meta="windows"></p>
+<p class="note" data-meta="macos"></p>
+</div>
+</div>
+</section>
+
+<section class="sec g-l" id="web">
+<div class="ghost">WEB</div>
+<div class="wrap pgrid">
+<div class="stage">
+<div class="brw"><div class="brw-frame"><div class="win"><div class="tb"><span class="url"><svg><use href="#i-lock"></use></svg>highfilm.app</span></div><div class="win-body"><div class="side"><i></i><i></i><i></i><i></i></div><div class="main"><div class="banner"></div><div class="posters"><span class="po" style="--a:#8a3200;--b:#160a05"></span><span class="po" style="--a:#20304a;--b:#0b1220"></span><span class="po" style="--a:#4a2030;--b:#180b12"></span><span class="po" style="--a:#2a3a20;--b:#0b120a"></span><span class="po" style="--a:#3a2a50;--b:#120b1a"></span></div></div></div></div></div></div>
+<div class="chip-float">بدون نصب</div>
+</div>
+<div>
+<span class="badge"><i class="dot"></i>وب</span>
+<h2>در مرورگر، <span class="gradient">بی‌درنگ.</span></h2>
+<p class="lead">نسخه‌ی وب را بدون نصب امتحان کنید؛ لینک از پنل مدیریت تنظیم می‌شود و مستقیم در مرورگر باز می‌شود.</p>
+<div class="actions"><a class="btn primary is-loading" data-dl="web" href="#"><svg><use href="#i-web"></use></svg><span>باز کردن نسخه‌ی وب</span></a></div>
+<p class="note" data-meta="web"></p>
+</div>
+</div>
+</section>
+
+<section class="sec faq" id="faq">
+<div class="wrap faq-grid">
+<div>
+<span class="badge muted"><i class="dot"></i>راهنما</span>
+<h2 style="margin-top:16px">سوال‌های <span class="gradient">پرتکرار.</span></h2>
+<p class="lead">اگر پاسخ‌تان اینجا نبود، از طریق پشتیبانی داخل اپ پیام بدهید.</p>
+</div>
+<div>
+<details open><summary>نسخه‌های جدید از کجا می‌آیند؟</summary><p>مدیر از پنل، لینک، نسخه و وضعیت هر پلتفرم را تنظیم می‌کند. این صفحه فقط فایل‌های فعال را نشان می‌دهد و لینک واقعی روی صفحه قابل مشاهده نیست.</p></details>
+<details><summary>چرا دکمه‌ی یک پلتفرم غیرفعال است؟</summary><p>یعنی مدیر آن پلتفرم را هنوز منتشر نکرده یا موقتاً غیرفعال کرده است. با فعال شدن در پنل، همین صفحه خودکار به‌روز می‌شود.</p></details>
+<details><summary>آیا اپ خودش بروزرسانی را اطلاع می‌دهد؟</summary><p>بله. اپ در شروع کار نسخه‌ی جدید را از سرور می‌پرسد و در صورت وجود نسخه‌ی تازه، دیالوگ بروزرسانی را نشان می‌دهد.</p></details>
+<details><summary>چطور روی Android TV نصب کنم؟</summary><p>فایل APK نسخه‌ی تلویزیون را از بخش «تلویزیون» دانلود کنید و با یک برنامه‌ی نصب‌کننده روی TV نصب کنید. رابط TV کامل با ریموت کار می‌کند.</p></details>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap footer-inner" style="display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:start">
+<div><b style="color:#fff">HIGHFILM</b><br/><span>یک کلیک تا سینما — دانلود امن و معتبر</span></div>
+<span id="year"></span>
+</div>
+</footer>
+<script>
+(function () {
+  'use strict';
+  var API_BASE = 'https://donyaye-relay.mirshahbazi.workers.dev';
+  var files = [];
+
+  var PLATFORMS = {
+    android: { label: 'اندروید', aliases: ['android'] },
+    ios: { label: 'iOS', aliases: ['ios'] },
+    tv: { label: 'Android TV', aliases: ['tv', 'android_tv'] },
+    windows: { label: 'ویندوز', aliases: ['windows'] },
+    macos: { label: 'مک', aliases: ['macos'] },
+    web: { label: 'وب', aliases: ['web'] }
+  };
+
+  function goUrl(token) {
+    return API_BASE + '/api/downloads/go/' + encodeURIComponent(token);
+  }
+
+  function pick(platform) {
+    var p = PLATFORMS[platform];
+    if (!p) return null;
+    for (var i = 0; i < p.aliases.length; i++) {
+      var found = files.find(function (f) { return f.platform === p.aliases[i] && f.status === 'enabled'; });
+      if (found) return found;
+    }
+    return files.find(function (f) { return f.platform === 'both' && f.status === 'enabled'; }) || null;
+  }
+
+  function formatSize(bytes) {
+    if (!bytes) return '';
+    var mb = bytes / 1024 / 1024;
+    return mb < 1 ? Math.round(bytes / 1024) + ' کیلوبایت' : mb.toFixed(1) + ' مگابایت';
+  }
+
+  function formatCount(n) {
+    n = Number(n || 0);
+    try { return n.toLocaleString('fa-IR'); } catch (e) { return String(n); }
+  }
+
+  function metaText(f) {
+    var parts = [];
+    if (f.version_name) parts.push('نسخه ' + f.version_name + (f.version_code ? ' (' + f.version_code + ')' : ''));
+    var size = formatSize(f.file_size);
+    if (size) parts.push(size);
+    if (f.downloads_count) parts.push(formatCount(f.downloads_count) + ' دانلود');
+    return parts.join(' · ');
+  }
+
+  function disable(el) {
+    el.classList.remove('btn', 'primary', 'is-loading');
+    el.classList.add('disabled');
+    el.setAttribute('aria-disabled', 'true');
+    el.removeAttribute('href');
+    var span = el.querySelector('span');
+    if (span) span.textContent = 'به‌زودی';
+    else el.textContent = 'به‌زودی';
+  }
+
+  function enable(el, file, label) {
+    el.classList.remove('disabled', 'is-loading');
+    el.removeAttribute('aria-disabled');
+    el.setAttribute('href', goUrl(file.token));
+    var span = el.querySelector('span');
+    if (label) {
+      if (span) span.textContent = label;
+      else el.textContent = label;
+    }
+  }
+
+  function render() {
+    var primary = pick('android') || files[0] || null;
+    var heroCta = document.getElementById('heroCta');
+    var heroLabel = document.getElementById('heroCtaLabel');
+    if (primary) {
+      enable(heroCta, primary, 'دانلود نسخه‌ی جدید');
+      heroLabel.textContent = 'دانلود برای ' + (PLATFORMS[primary.platform] ? PLATFORMS[primary.platform].label : 'همه پلتفرم‌ها');
+    } else {
+      disable(heroCta);
+      heroLabel.textContent = 'به‌زودی';
+    }
+
+    document.querySelectorAll('[data-dl]').forEach(function (el) {
+      var key = el.getAttribute('data-dl');
+      var f = pick(key);
+      if (f) enable(el, f);
+      else disable(el);
+    });
+
+    document.querySelectorAll('[data-meta]').forEach(function (el) {
+      var f = pick(el.getAttribute('data-meta'));
+      el.textContent = f ? metaText(f) : '';
+    });
+
+    document.querySelectorAll('[data-ticket]').forEach(function (tk) {
+      var key = tk.getAttribute('data-ticket');
+      var f = pick(key);
+      var ver = tk.querySelector('[data-tk-ver]');
+      if (f) {
+        tk.classList.add('ok');
+        if (ver) ver.textContent = f.version_name ? ('v' + f.version_name) : 'فعال';
+      } else {
+        if (ver) ver.textContent = 'به‌زودی';
+      }
+    });
+
+    var navCta = document.getElementById('navCta');
+    if (navCta && primary) {
+      navCta.setAttribute('href', goUrl(primary.token));
+    }
+  }
+
+  function showError(msg) {
+    var el = document.getElementById('dlError');
+    if (!el) return;
+    el.hidden = false;
+    el.textContent = msg;
+    document.querySelectorAll('.is-loading').forEach(disable);
+  }
+
+  function loadConfig() {
+    fetch(API_BASE + '/api/downloads/config', { headers: { Accept: 'application/json' }, cache: 'no-store' })
+      .then(function (res) {
+        if (!res.ok) throw new Error('پاسخ نامعتبر از سرور');
+        return res.json();
+      })
+      .then(function (data) {
+        if (!data || data.status !== true) throw new Error('پیکربندی معتبری دریافت نشد');
+        files = Array.isArray(data.files) ? data.files : [];
+        render();
+      })
+      .catch(function () {
+        showError('دریافت لیست دانلود ممکن نشد. لطفاً دوباره تلاش کنید.');
+      });
+  }
+
+  var desktop = document.getElementById('desktopPreview');
+  document.querySelectorAll('[data-os-tab]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var os = btn.getAttribute('data-os-tab');
+      document.querySelectorAll('[data-os-tab]').forEach(function (b) {
+        b.setAttribute('aria-selected', String(b === btn));
+      });
+      if (desktop) desktop.setAttribute('data-os', os);
+    });
+  });
+
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.navlinks a[data-s], .dock a[data-s]'));
+  function syncActive() {
+    var y = window.scrollY + window.innerHeight * 0.35;
+    var current = 'home';
+    sections.forEach(function (s) { if (s.offsetTop <= y) current = s.id; });
+    links.forEach(function (a) {
+      a.classList.toggle('on', a.getAttribute('data-s') === current);
+    });
+  }
+
+  var progress = document.getElementById('progress');
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    if (progress) progress.style.width = (h > 0 ? (window.scrollY / h) * 100 : 0) + '%';
+    syncActive();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+
+  loadConfig();
+})();
+</script>
+</body>
+</html>
